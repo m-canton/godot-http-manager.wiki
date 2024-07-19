@@ -1,0 +1,1 @@
+`SceneManagerRoute` is a custom resource that defines a route for a client. It is important you set a client resource in `client` property.

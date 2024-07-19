@@ -18,4 +18,4 @@ func _on_request_completed(response: SceneManagerResponse) -> void:
     print(data)
 ```
 
-`start` method from `SceneManagerRequest` has an optional param that sets the url params with a `Dictionary`. It supports `null`, `bool`, `int`, `float`, `String` and `Array` values.
+`start` method from `SceneManagerRequest` has an optional param that sets the url params with a `Dictionary`. It supports `null`, `bool`, `int`, `float`, `String` and `Array` values. Do not use nested `Array`.

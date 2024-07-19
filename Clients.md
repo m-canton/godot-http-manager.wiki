@@ -3,3 +3,7 @@ A `SceneManagerClient` is a resource type where you defines a host to resquest.
 ## Constraints
 
 To add contraints you must add a set in `constraint_sets` since the inspector. You can add different constraint set and set active index with `constraint_current_set`. If you want to activate the first set, then you set index `0`.
+
+### Constraint types
+
+- `SceneManagerConstraintRequest` has `requests` and `seconds` properties to indicate how many requests for that number of seconds. You can add multiple times this constraint because there are APIs where a maximum number of requests per second and another maximum per minute are indicated.

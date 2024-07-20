@@ -4,3 +4,5 @@
 - `headers`. Default headers for requests created with this route.
 - `method`. Request method: GET, POST, PUT...
 - `priority`. Request priority in the client. A lower priority value is requesting before.
+
+See [routes](https://github.com/m-canton/godot-http-manager/tree/main/addons/http_manager/test/restful_api/routes) folder for examples.

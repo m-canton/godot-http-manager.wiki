@@ -11,4 +11,4 @@ Within a set, there is a `constraints` property to add different constraints.
 ### Constraint types
 
 - `SceneManagerConstraintRequest` has `requests` and `seconds` properties to indicate how many requests for that number of seconds. You can add multiple times this constraint because there are APIs where a maximum number of requests per second and another maximum per minute are indicated.
-    Also you can add different methods to handle constraints for these.
+      Also you can add different methods to handle constraints for these.

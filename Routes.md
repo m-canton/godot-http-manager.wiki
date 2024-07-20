@@ -1,3 +1,3 @@
 `SceneManagerRoute` is a custom resource that defines a route for a client with the following properties:
 - `client`. It cannot be `null` for now. See [Clients](https://github.com/m-canton/godot-http-manager/wiki/Clients).
-- `uri_pattern`. Route URI. Example: `/posts/{id}/{edit?}`. If `id` is a key in `start` method param, then it is used in this URL. If `edit` key does not exist, URI is `/posts/{id}`.
+- `uri_pattern`. Route URI. Example: `/posts/{id}/{edit?}`. If `id` is a key in `start` method param, then `{id}` is replaced by its `value`. If `edit` key does not exist, URI is `/posts/{id}`.

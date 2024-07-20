@@ -11,9 +11,11 @@ const A_ROUTE := preload("res://path/to/route.tres") # SceneManagerRoute resourc
 
 func _make_a_request() -> void:
     var request := SceneManager.create_request_from_route(A_ROUTE)
+    
     var error := request.start({
         a_url_param = "value"
     })
+    
     if error == OK:
         request.completed.connect(_on_request_completed)
 

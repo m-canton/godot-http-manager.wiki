@@ -9,9 +9,13 @@ When you have these resources, you can start to request using the following code
 ```gdscript
 const A_ROUTE := preload("res://path/to/route.tres") # SceneManagerRoute resource
 
-SceneManagerRequest.create_from_route(A_ROUTE).start({
-
-}).completed.connect(_on_request_completed)
+func _make_a_request() -> void:
+    var request := SceneManager.create_request_from_route(A_ROUTE)
+    var error := request.start({
+        a_url_param = "value"
+    })
+    if error == OK:
+        request.completed.connect(_on_request_completed)
 
 func _on_request_completed(response: SceneManagerResponse) -> void:
     var data = response.parse()

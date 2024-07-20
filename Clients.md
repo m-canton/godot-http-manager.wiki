@@ -1,5 +1,7 @@
 A `SceneManagerClient` is a resource type where you defines a host to resquest.
 
+See `addons/http_manager/test/restful_api/restful_api.tres` to see an example.
+
 ## Constraints
 
 To add contraints you must add a set in `constraint_sets` since the inspector. You can add different constraint set and set active index with `constraint_current_set`. If you want to activate the first set, then you set index `0`.

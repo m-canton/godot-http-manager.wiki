@@ -15,4 +15,5 @@ func _start_request() -> void:
     }).start([func(response): print(response.parse())])
 ```
 
-`SceneManagerRequest.start()` method has an optional param to set listeners (complete, success, failure). `HTTPManagerRoute.create_request()` param are the url params as `Dictionary`. It supports `null`, `bool`, `int`, `float`, `String` and `Array` values. Do not use nested `Array`.
+- `HTTPManagerRoute.create_request()` param are the url params as `Dictionary`. It supports `null`, `bool`, `int`, `float`, `String` and `Array` values. Do not use nested `Array`.
+- `SceneManagerRequest.start()` method has an optional param to set listeners (complete, success, failure).

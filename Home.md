@@ -13,7 +13,8 @@ func _start_request() -> void:
     A_ROUTE.create_request({
         a_url_param = "value"
     }).start(func(response: SceneManagerResponse):
-        if response.successful: print(response.parse())
+        if response.successful:
+            print(response.parse())
     )
 ```
 

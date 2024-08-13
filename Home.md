@@ -12,10 +12,7 @@ const A_ROUTE := preload("res://path/to/route.tres") # SceneManagerRoute resourc
 func _start_request() -> void:
     A_ROUTE.create_request({
         a_url_param = "value"
-    }).start(func(response: SceneManagerResponse):
-        if response.successful:
-            print(response.parse())
-    )
+    }).start([func(response): print(response.parse())])
 ```
 
 `start` method from `SceneManagerRequest` has an optional param that sets the url params with a `Dictionary`. It supports `null`, `bool`, `int`, `float`, `String` and `Array` values. Do not use nested `Array`.

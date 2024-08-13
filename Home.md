@@ -10,12 +10,9 @@ When you have these resources, you can start to request using the following code
 const A_ROUTE := preload("res://path/to/route.tres") # SceneManagerRoute resource
 
 func _start_request() -> void:
-    var r := A_ROUTE.create_request({
+    A_ROUTE.create_request({
         a_url_param = "value"
-    })
-
-    if r and HTTPManager.request(r) == OK:
-        r.completed.connect(_on_request_completed)
+    }).start(_on_request_completed)
 
 func _on_request_completed(response: SceneManagerResponse) -> void:
     var data = response.parse()

@@ -20,6 +20,19 @@ func _start_request() -> void:
 - `HTTPManagerRoute.create_request()` param are the url params as `Dictionary`. It supports `null`, `bool`, `int`, `float`, `String` and `Array` values. Do not use nested `Array`.
 - `SceneManagerRequest.start()` method has an optional param to set listeners (complete, success, failure).
 
+# Body
+
+While `HTTPManagerRequest` has the `set_body()` method to add the body to a request, there are the `set_urlencoded_body` and `set_json_body` variants to speed up the process.
+
+```gdscript
+request.set_urlencoded_body({
+    a_body_param = "hello",
+    other_param = 3,
+})
+
+request.set_body("a text", MIME.Type.TEXT)
+```
+
 # Listeners
 
 `SceneManagerRequest.start()` has an optional argument to pass listeners (callables with `HTTPManagerResponse` argument) for complete, success and failure.

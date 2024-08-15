@@ -14,7 +14,7 @@ var _client_id := "XXX"
 var _client_secret := "YYY"
 var _codes := HTTPOAuth2.pcke_codes(128, PCKE_METHOD)
 
-func auth() -> void:
+func auth() -> Error:
 	var doc := HTMLDocument.new()
 	doc.add_doctype().start_html({
 		lang = "en",

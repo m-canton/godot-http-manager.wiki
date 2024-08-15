@@ -4,4 +4,4 @@ You use `HTTPManagerRequest.start()` to start a request. Alternatively, you can 
 
 # Authorization Code Grant with PKCE
 
-`HTTPOAuth2.pcke_codes()` generates random verifier and challenge codes to use them in the API authorization.
+`HTTPOAuth2.pcke_codes()` generates random verifier and challenge codes to use them in an API authorization.

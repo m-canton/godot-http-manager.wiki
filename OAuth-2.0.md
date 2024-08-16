@@ -48,11 +48,11 @@ func _on_auth(response: HTTPManagerResponse) -> void:
 
 func _auth_token(code: String) -> HTTPManagerRequest:
 	var route: HTTPManagerRoute = load("res://path/to/route/auth_token.tres")
-	return route.create_request().set_urlencoded_body({
+	return route.create_request().set_body({
 		grant_type = "authorization_code",
 		code = code,
 		code_verifier = _pcke_codes["code_verifier"],
-	}).set_basic_auth(_client_id, _client_secret)
+	}, MIME.Type.URL_ENCODED).set_basic_auth(_client_id, _client_secret)
 
 
 func _on_auth_token(response: HTTPManagerResponse) -> void:

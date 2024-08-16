@@ -12,7 +12,7 @@ const PKCE_METHOD := OAuth2PKCE.Method.PLAIN
 
 var _client_id := "XXX"
 var _client_secret := "YYY"
-var _codes := OAuth2PKCE.generate_codes(128, PKCE_METHOD )
+var _codes := OAuth2PKCE.generate_codes(128, PKCE_METHOD)
 
 func auth() -> Error:
 	var doc := HTMLDocument.new()

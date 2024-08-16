@@ -24,7 +24,7 @@ func _start_request() -> void:
 
 I recommend following these guidelines:
 - Do not edit the `addons/http_manager` folder. Things will disappear when you want to update the plugin.
-- In the folder where you store your scenes and scripts, which can be called `src`, add the directory `addons/http_manager`. For each different API, create a subfolder here where you add:
+- Add a `http` folder in your project. For each different API, create a subfolder where you add:
     - `HTTPManagerClient` resource. Sometimes you want to store multiple clients due to API versions: `/v1`, `/v2`
     - `routes` subfolder that contains all the `HTTPManagerRoute`s for this client.
 

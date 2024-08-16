@@ -38,7 +38,7 @@ request.set_body({
     other_param = 3,
 }, MIME.Type.URL_ENCODED)
 
-ROUTE_RESOURCE.create_request({
+ROUTE_RESOURCE.create_request({}, {
     key = "value",
 }, MIME.Type.JSON, {
     charset = "utf-8",

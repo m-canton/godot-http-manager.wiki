@@ -30,7 +30,7 @@ I recommend following these guidelines:
 
 # Body
 
-You can set a body using `HTTPManagerRequest.set_body()`. You can add it with `HTTPManagerRoute.create_request` with the optional params.
+You can set a body using `HTTPManagerRequest.set_body()`. You can add it with `HTTPManagerRoute.create_request()` with the optional params.
 
 ```gdscript
 request.set_body({

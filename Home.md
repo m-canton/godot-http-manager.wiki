@@ -20,6 +20,14 @@ func _start_request() -> void:
 - `HTTPManagerRoute.create_request()` param are the url params as `Dictionary`. It supports `null`, `bool`, `int`, `float`, `String` and `Array` values. Do not use nested `Array`.
 - `SceneManagerRequest.start()` method has an optional param to set listeners (complete, success, failure).
 
+# Project Tips
+
+I recommend following these guidelines:
+- Do not edit the `addons/http_manager` folder. Things will disappear when you want to update the plugin.
+- In the folder where you store your scenes and scripts, which can be called `src`, add the directory `addons/http_manager`. For each different API, create a subfolder here where you add:
+    - `HTTPManagerClient` resource. Sometimes you want to store multiple clients due to API versions: `/v1`, `/v2`
+    - `routes` subfolder that contains all the `HTTPManagerRoute`s for this client.
+
 # Body
 
 While `HTTPManagerRequest` has the `set_body()` method to add the body to a request, there are the `set_urlencoded_body` and `set_json_body` variants to speed up the process.

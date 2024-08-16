@@ -41,6 +41,8 @@ request.set_urlencoded_body({
 request.set_body("a text", MIME.Type.TEXT)
 ```
 
+**Remark:** `request.set_body({ param = data }, MIME.Type.URL_ENCODED)` only set the MIME type. `set_urlencoded_body` uses a client parser.
+
 # Listeners
 
 `SceneManagerRequest.start()` has an optional argument to pass listeners (callables with `HTTPManagerResponse` argument) for complete, success and failure.

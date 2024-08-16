@@ -30,18 +30,18 @@ I recommend following these guidelines:
 
 # Body
 
-While `HTTPManagerRequest` has the `set_body()` method to add the body to a request, there are the `set_urlencoded_body` and `set_json_body` variants to speed up the process.
+You can set a body using `HTTPManagerRequest.set_body()`. You can add it with `HTTPManagerRoute.create_route` with the optional params.
 
 ```gdscript
-request.set_urlencoded_body({
+request.set_body({
     a_body_param = "hello",
     other_param = 3,
+}, MIME.Type.URL_ENCODED)
+
+request.set_body({}, MIME.Type.JSON, {
+    charset = "utf-8",
 })
-
-request.set_body("a text", MIME.Type.TEXT)
 ```
-
-**Remark:** `request.set_body({ param = data }, MIME.Type.URL_ENCODED)` only set the MIME type. `set_urlencoded_body` uses a client parser.
 
 # Listeners
 

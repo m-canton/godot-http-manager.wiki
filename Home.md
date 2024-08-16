@@ -40,7 +40,7 @@ request.set_body({
 
 request.set_body({}, MIME.Type.JSON, {
     charset = "utf-8",
-})
+}) # Adds "Content-Type: application/json; charset=utf-8" as header
 ```
 
 # Listeners

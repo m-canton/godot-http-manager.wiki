@@ -38,7 +38,9 @@ request.set_body({
     other_param = 3,
 }, MIME.Type.URL_ENCODED)
 
-request.set_body({}, MIME.Type.JSON, {
+ROUTE_RESOURCE.create_request({
+    key = "value",
+}, MIME.Type.JSON, {
     charset = "utf-8",
 }) # Adds "Content-Type: application/json; charset=utf-8" as header
 ```

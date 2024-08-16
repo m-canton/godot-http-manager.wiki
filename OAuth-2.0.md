@@ -48,7 +48,7 @@ func _on_auth(response: HTTPManagerResponse) -> void:
 
 func _auth_token(code: String) -> HTTPManagerRequest:
 	var route: HTTPManagerRoute = load("res://path/to/route/auth_token.tres")
-	return route.create_request().set_body({
+	return route.create_request({}, {
 		grant_type = "authorization_code",
 		code = code,
 		code_verifier = _pcke_codes["code_verifier"],

@@ -8,11 +8,10 @@ You use `HTTPManagerRequest.start()` to start a request. Alternatively, you can 
 
 ```gdscript
 const PORT := 8120 # Choose a free port.
-const PKCE_METHOD := OAuth2PKCE.Method.PLAIN
 
 var _client_id := "XXX"
 var _client_secret := "YYY"
-var _pkce := OAuth2PKCE.generate_pkce(128, PKCE_METHOD)
+var _pkce := OAuth2.generate_pkce(128, OAuth2PKCE.Method.PLAIN)
 
 func auth() -> Error:
 	var doc := HTMLDocument.new()
@@ -33,8 +32,8 @@ func auth() -> Error:
 	return route.create_request({
 		response_type = "code",
 		client_id = _client_id,
-		code_challenge = _pcke.code_challenge,
-		code_challenge_method = OAuth2PKCE.method_to_string(PKCE_METHOD)
+		code_challenge = _pkce.code_challenge,
+		code_challenge_method = _pkce.get_method_string(),
 	}).oauth2(PORT).set_redirect_html(doc.text).start(_on_auth)
 
 

@@ -12,7 +12,7 @@ const PKCE_METHOD := OAuth2PKCE.Method.PLAIN
 
 var _client_id := "XXX"
 var _client_secret := "YYY"
-var _codes := OAuth2PKCE.generate_codes(128, PKCE_METHOD)
+var _pkce := OAuth2PKCE.generate_pkce(128, PKCE_METHOD)
 
 func auth() -> Error:
 	var doc := HTMLDocument.new()
@@ -33,7 +33,7 @@ func auth() -> Error:
 	return route.create_request({
 		response_type = "code",
 		client_id = _client_id,
-		code_challenge = _pcke_codes["code_challenge"],
+		code_challenge = _pcke.code_challenge,
 		code_challenge_method = OAuth2PKCE.method_to_string(PKCE_METHOD)
 	}).oauth2(PORT).set_redirect_html(doc.text).start(_on_auth)
 
@@ -51,7 +51,7 @@ func _auth_token(code: String) -> HTTPManagerRequest:
 	return route.create_request({}, {
 		grant_type = "authorization_code",
 		code = code,
-		code_verifier = _pcke_codes["code_verifier"],
+		code_verifier = _pcke.code_verifier,
 	}, MIME.Type.URL_ENCODED).set_basic_auth(_client_id, _client_secret)
 
 

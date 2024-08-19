@@ -11,6 +11,24 @@
 - `start_tag()` opens a block tag: `<h2>`. Some additional `start_*` methods have been added to add specific tags.
 - `close_tag()` closes an open block tag: `</h2>`.
 
+## Simple Document
+
+```gdscript
+var doct := HTMLDocument.new()
+doc.add_doctype().start_html({
+	lang = "en",
+}) \
+	.start_head() \
+		.add_meta({ charset = "UTF-8" }) \
+	.close_tag() \
+	.start_body() \
+		.start_p() \
+			.add_text("Hello world!") \
+		.close_tag() \
+	.close_tag() \
+.close_tag()
+```
+
 ## Writing utils
 
 - `newline()` starts a newline in code. Do not confuse with `<br>`.

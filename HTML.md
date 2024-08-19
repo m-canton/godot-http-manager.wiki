@@ -2,7 +2,7 @@
 
 `HTMLDocument` creates a simple HTML document using chain methods. Tags are added in the order they are called.
 
-*Note:* It still does not format reserved characters in HTML.
+**Note:** It still does not format reserved characters in HTML.
 
 - `add_doctype()` adds the doctype: `<!DOCTYPE hmtl>`. It should always be called at the beginning.
 - `add_comment()` adds a comment: `<!-- My comment -->`.

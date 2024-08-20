@@ -1,6 +1,17 @@
 # OAuth 2.0
 
-You use `HTTPManagerRequest.start()` to start a request. Alternatively, you can use `HTTPManagerRequest.oauth2()` to create a local oauth 2.0 redirect that allows the data to be captured. When you call `OAuth2.start()`, it internally uses `OS.shell_open()` to open the URL in your browser and listen to the port specified in the `oauth2()` method.
+You use `HTTPManagerRequest.start()` to start a request. Alternatively, you can use `HTTPManagerRequest.oauth2()` to create a local OAuth 2.0 redirect server that captures the data. When you call `OAuth2.start()`, it internally uses `OS.shell_open()` to open the URL in your browser and listen to the port specified in the `oauth2()` method.
+
+```gdscript
+func auth(scopes: PackedStringArray) -> Error:
+	var route: HTTPManagerRoute = load("res://addons/google_identity/http/routes/auth.tres")
+	return route.create_request({
+		a_url_query_param = "hello",
+	}).oauth2().start_with_server({
+		on_complete = _on_auth_completed, # On complete listener (Callable with response param)
+		timeout = 60.0, # Default value, you can omit
+	})
+```
 
 ## State
 

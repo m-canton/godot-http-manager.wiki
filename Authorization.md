@@ -31,7 +31,7 @@ expires_in=1000
 token_type="Bearer"
 ```
 
-Ensure all the keys are here to work well. You can create an issue if you find other cases.
+Ensure all the keys are here to work well. You can create an issue if you find other cases. I didn't find other case different to Bearer token.
 
 ## State
 

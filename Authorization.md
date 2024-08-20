@@ -21,7 +21,7 @@ id="1234"
 secret="abcd"
 ```
 
-When OAuth 2.0 token is received, you stores the data using `client.data.save_oauth2_token_from_response`. It is added to the file:
+When OAuth 2.0 token is received, you stores the data using `client_resource.data.save_oauth2_token_from_response`. It is added to the file:
 
 ```ini
 [token]

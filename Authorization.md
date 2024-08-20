@@ -3,7 +3,7 @@
 You use `HTTPManagerRequest.start()` to start a request. Alternatively, you can use `HTTPManagerRequest.oauth2()` to create a local OAuth 2.0 redirect server that captures the data. When you call `OAuth2.start()`, it internally uses `OS.shell_open()` to open the URL in your browser and listen to the port specified in the `oauth2()` method.
 
 ```gdscript
-func auth(scopes: PackedStringArray) -> Error:
+func auth() -> Error:
 	var route: HTTPManagerRoute = load("res://path/to/route/auth.tres")
 	return route.create_request({
 		a_url_query_param = "hello",

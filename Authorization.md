@@ -13,6 +13,26 @@ func auth() -> Error:
 	})
 ```
 
+`route` has a client with credentials in `client.ini`. The file must contain:
+
+```ini
+[client]
+id="1234"
+secret="abcd"
+```
+
+When OAuth 2.0 token is received, you stores the data using `client.data.save_oauth2_token_from_response`. It is added to the file:
+
+```ini
+[token]
+access_token="1234"
+refresh_token="abcd"
+expires_in=1000
+token_type="Bearer"
+```
+
+Ensure all the keys are here to work well. You can create an issue if you find other cases.
+
 ## State
 
 You can add a random `state` url param using `OAuth2.set_state()` chain method. You can set length with optional param (default value is `100`).

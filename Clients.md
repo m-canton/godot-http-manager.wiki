@@ -4,7 +4,7 @@ The [restful_api.tres](https://github.com/m-canton/godot-http-manager/blob/main/
 
 ## Data
 
-It indicates a subpath to store client data. It is relative to `HTTPManagerClient.get_clients_dir()`.
+`SceneManagerClientData` indicates a subpath to store client data. It is relative to `HTTPManagerClient.get_clients_dir()`.
 
 ## Constraints
 

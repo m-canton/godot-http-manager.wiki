@@ -2,6 +2,10 @@ A `SceneManagerClient` is a resource type where you defines a host to resquest.
 
 The [restful_api.tres](https://github.com/m-canton/godot-http-manager/blob/main/addons/http_manager/test/restful_api/restful_api.tres) file is an example.
 
+## Data
+
+It indicates a subpath to store client data. It is relative to `HTTPManagerClient.get_clients_dir()`.
+
 ## Constraints
 
 To add contraints you must add a set in `constraint_sets` since the inspector. You can add different constraint set and set active index with `constraint_current_set`. If you want to activate the first set, then you set index `0`.

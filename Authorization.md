@@ -4,7 +4,7 @@ You use `HTTPManagerRequest.start()` to start a request. Alternatively, you can 
 
 ```gdscript
 func auth(scopes: PackedStringArray) -> Error:
-	var route: HTTPManagerRoute = load("res://addons/google_identity/http/routes/auth.tres")
+	var route: HTTPManagerRoute = load("res://path/to/route/auth.tres")
 	return route.create_request({
 		a_url_query_param = "hello",
 	}).oauth2().start_with_server({

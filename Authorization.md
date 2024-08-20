@@ -1,8 +1,8 @@
-# Introduction
+# OAuth 2.0
 
 You use `HTTPManagerRequest.start()` to start a request. Alternatively, you can use `HTTPManagerRequest.oauth2()` to create a local oauth 2.0 redirect that allows the data to be captured. When you call `OAuth2.start()`, it internally uses `OS.shell_open()` to open the URL in your browser and listen to the port specified in the `oauth2()` method.
 
-# Authorization Code Grant with PKCE
+## Authorization Code Grant with PKCE
 
 `OAuth2PKCE.generate_codes()` generates random code verifier and code challenge to use them in API authorization.
 

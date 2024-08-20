@@ -4,7 +4,7 @@
 - `headers`. Default headers for requests created with this route.
 - `method`. Request method: GET, POST, PUT...
 - `priority`. Request priority in the client. A lower priority value is requesting before.
-- `auth_type`. Auth type.
-- `auth_route`. Route to request auth.
+- `auth_type`. Authorization type. It is used to add headers.
+- `auth_route`. Route to request authorization.
 
 The [routes](https://github.com/m-canton/godot-http-manager/tree/main/addons/http_manager/test/restful_api/routes) folder has some examples.

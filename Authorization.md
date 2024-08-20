@@ -8,6 +8,8 @@ You can add a random `state` url param using `OAuth2.set_state()` chain method. 
 
 ## PKCE
 
+`OAuth2.set_pkce()` is a chain method to add PKCE code verifier and code challenge in the URL. It supports `"plain"` and `"S256"` methods.
+
 `OAuth2PKCE.generate_codes()` generates random code verifier and code challenge to use them in API authorization.
 
 ```gdscript

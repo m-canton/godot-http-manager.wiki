@@ -31,7 +31,7 @@ I recommend following these guidelines:
 
 # Body
 
-You can set a body using `HTTPManagerRequest.set_body()`. You can add it with `HTTPManagerRoute.create_request()` with the optional params.
+You can set a body using `HTTPManagerRequest.set_body()`. Uses the second and third params to add a MIME type to parse and set Content-Type header.
 
 ```gdscript
 request.set_body({
@@ -39,7 +39,7 @@ request.set_body({
     other_param = 3,
 }, MIME.Type.URL_ENCODED)
 
-route.create_request({}, {
+route.create_request().set_body({
     key = "value",
 }, MIME.Type.JSON, {
     charset = "utf-8",

@@ -26,7 +26,7 @@ I recommend following these guidelines:
 - Do not edit the `addons/http_manager` folder. Things will disappear when you want to update the plugin.
 - Add a `http` folder in your project. For each different API, create a subfolder where you add:
     - `HTTPManagerClient` resource. Sometimes you want to store multiple clients due to API versions: `/v1`, `/v2`
-    - `HTTPManagerClientData` resource. Set this resource in your `HTTPManagerClient` to store data from requests.
+    - `HTTPManagerClientData` resource. Set this resource in your `HTTPManagerClient` to store data from requests. More info [here](https://github.com/m-canton/godot-http-manager/wiki/Clients#data).
     - `routes` subfolder that contains all the `HTTPManagerRoute`s for this client.
 
 # Body

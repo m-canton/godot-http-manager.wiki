@@ -9,10 +9,9 @@ There are two main resources to create:
 When you have these resources, you can start to request using the following code:
 
 ```gdscript
-const A_ROUTE := preload("res://path/to/route.tres") # SceneManagerRoute resource
-
 func _start_request() -> void:
-    A_ROUTE.create_request({
+    var route: SceneManagerRoute = load("res://path/to/route.tres")
+    route.create_request({
         a_url_param = "value"
     }).start([func(response): print(response.parse())])
 ```
@@ -40,7 +39,7 @@ request.set_body({
     other_param = 3,
 }, MIME.Type.URL_ENCODED)
 
-ROUTE_RESOURCE.create_request({}, {
+route.create_request({}, {
     key = "value",
 }, MIME.Type.JSON, {
     charset = "utf-8",

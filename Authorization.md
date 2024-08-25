@@ -2,6 +2,8 @@
 
 You can use `HTTPManagerRequest.oauth2()` to create a local OAuth 2.0 redirect server that captures the data. When you call `OAuth2.start()`, it internally uses `OS.shell_open()` to open the URL in your browser and listen requests to the redirect URI.
 
+**Note:** The OAuth 2.0 server implementation is intended for personal applications. You must not share your client credentials across applications.
+
 ```gdscript
 func auth() -> Error:
 	var route: HTTPManagerRoute = load("res://path/to/route/auth.tres")

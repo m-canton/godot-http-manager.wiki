@@ -23,6 +23,8 @@ id="1234"
 secret="abcd"
 ```
 
+Also, you must set OAuth2 Code as auth type and add a route token with auth type OAuth2 Token.
+
 When OAuth 2.0 token is received, it is added to the file:
 
 ```ini

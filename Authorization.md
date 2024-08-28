@@ -9,7 +9,7 @@ func auth() -> Error:
 	var route: HTTPManagerRoute = load("res://path/to/route/auth.tres")
 	return route.create_request({
 		a_url_query_param = "hello",
-	}).oauth2().start_with_server({
+	}).oauth2().start({
 		on_complete = _on_auth_completed, # On complete listener (Callable with response param)
 		timeout = 60.0, # Default value, you can omit
 	})

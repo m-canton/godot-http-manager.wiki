@@ -23,7 +23,7 @@ id="1234"
 secret="abcd"
 ```
 
-Also, you must set OAuth2 Code as auth type and add a route token with auth type OAuth2 Token.
+Also, you must set OAuth2 Code as auth type and token-type route in `auth_route`.
 
 When OAuth 2.0 token is received, it is added to the file:
 
@@ -37,7 +37,7 @@ token_type="Bearer"
 
 Ensure all the keys are here and your routes have `OAUTH2_CHECK` as `auth_type` and a code-type `auth_route` to work well. You can create an issue if you find other cases. I didn't find other case different to Bearer token.
 
-You could duplicate a route to create routes with some properties set
+You could duplicate a route to create routes with some properties set.
 
 ## State
 

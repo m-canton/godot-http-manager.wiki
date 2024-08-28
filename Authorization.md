@@ -15,7 +15,7 @@ func auth() -> Error:
 	})
 ```
 
-`route` has a client with credentials in `client.ini`. The file must contain:
+`route` has a client with credentials in `client.ini` (see [Client Data](https://github.com/m-canton/godot-http-manager/wiki/Clients#data)). The file must contain:
 
 ```ini
 [client]

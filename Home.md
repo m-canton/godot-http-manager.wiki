@@ -48,7 +48,7 @@ route.create_request().set_body({
 }) # Adds "Content-Type: application/json; charset=utf-8" as header
 ```
 
-Also, there are `set_json_body()` and `set_urlencoded_body()` methods.
+Also, there are `set_json_body()` and `set_urlencoded_body()` methods which add the corresponding MIME type.
 
 # Listeners
 

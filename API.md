@@ -5,9 +5,13 @@ You can extend `HTTPManagerAPI` to define methods which return requests. So you 
 ```gdscript
 class_name MyAPI extends HTTPManagerAPI
 
-func posts_index(q: String) -> HTTPManagerRequest:
+func posts_index(q: String, page := 1, limit := 25) -> HTTPManagerRequest:
+    var params := { q = q }
+    if page > 1: params["page"] = page
+    if limit != 25: params["limit"] = clamp(limit, 1, 50)
+    
     # It must exist /routes/posts_index.tres
-    return _request("posts_index", { q = q })
+    return _request("posts_index", params)
 ```
 
 # Groups

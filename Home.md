@@ -1,3 +1,5 @@
+The wiki always refers to the latest code version on GitHub.
+
 # Introduction
 
 Build your API requests using resources!

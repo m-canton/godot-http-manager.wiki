@@ -1,6 +1,6 @@
 # Introduction
 
-You can extend `HTTPManagerAPI` to define methods which return requests. So you can use it in every scene by adding it with var _api := MyAPI.new() where MyAPI is the api.gd class name. You can use _request to create requests from route subpaths after overriding the _get_base_dir method.
+You can extend `HTTPManagerAPI` to define methods which return requests. So you can use it in every scene by adding it with var `_api := MyAPI.new()` where `MyAPI` is the `api.gd` class name. You can use _request to create requests from route subpaths after overriding the `_get_base_dir method`.
 
 ```gdscript
 class_name MyAPI extends HTTPManagerAPI

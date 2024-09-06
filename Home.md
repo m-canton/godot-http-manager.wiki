@@ -26,7 +26,7 @@ I recommend following these guidelines:
 - Add a `http` folder in your project. For each different API, create a subfolder where you add:
     - `HTTPManagerClient` resource. Sometimes you want to store multiple clients due to API versions: `/v1`, `/v2`
     - `HTTPManagerClientData` resource. Set this resource in your `HTTPManagerClient` to store data from requests. More info [here](https://github.com/m-canton/godot-http-manager/wiki/Clients#data).
-    - `api.gd`. You can create a custom `RefCounted` to convert routes resources in methods. So you can use it in every scene by adding it with `var _api := MyAPI.new()` where `MyAPI` is the `api.gd` class name. It is recommended to use `load` to load the routes in each method to avoid a massive load.
+    - `api.gd`. You can extend `HTTPManagerAPI` to define methods which return requests. So you can use it in every scene by adding it with `var _api := MyAPI.new()` where `MyAPI` is the `api.gd` class name. You can use `_request` to create requests from route subpaths after overriding the `_get_base_dir` method.
     - `routes` subfolder that contains all the `HTTPManagerRoute`s for this client.
 
 # Body

@@ -12,4 +12,4 @@ After you add this line in your main `api.gd`:
 var posts := preload("routes/posts/api.gd").new()
 ```
 
-Then editor autocompletes methods when you use `_api.posts.`
+Then editor autocompletes methods when you use `_api.posts.`.

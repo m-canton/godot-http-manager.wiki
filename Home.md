@@ -26,7 +26,7 @@ func _start_request() -> void:
 I recommend following these guidelines:
 - Do not edit the `addons/http_manager` folder. Things will disappear when you want to update the plugin.
 - Add a `http` folder in your project. For each different API, create a subfolder where you add:
-    - `HTTPManagerClient` resource. Sometimes you want to store multiple clients due to API versions: `/v1`, `/v2`
+    - `HTTPManagerClient` resource. Sometimes you want to store multiple clients due to API versions: `/v1`, `/v2`. Also OAuth 2.0 routes can have different base URLs.
     - `HTTPManagerClientData` resource. Set this resource in your `HTTPManagerClient` to store data from requests. More info [here](https://github.com/m-canton/godot-http-manager/wiki/Clients#data).
     - `api.gd`. See [API](/m-canton/godot-http-manager/wiki/API).
     - `routes` subfolder that contains all the `HTTPManagerRoute`s for this client. You can create subfolders with `api.gd` that extends `HTTPManagerAPIGroup` to split routes. So you add `var posts := preload("path/to/api.gd").new()` in your main `api.gd` and use it with `_api.posts.search("query").start(func(response): print(response.parse()))`.

@@ -1,6 +1,6 @@
 A `SceneManagerClient` is a resource type where you defines a host to resquest.
 
-The [restful_api.tres](https://github.com/m-canton/godot-http-manager/blob/main/addons/http_manager/test/restful_api/restful_api.tres) file is an example.
+The [restful_api.tres](https://github.com/m-canton/godot-http-manager/blob/main/test/restful_api/restful_api.tres) file is an example.
 
 ## Data
 
